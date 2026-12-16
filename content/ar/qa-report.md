@@ -5,24 +5,23 @@
 | metric | value |
 |---|---|
 | chapters | 86 |
-| blocks | 2465 |
-| source → extracted chars | 343,213 → 343,245 (0.0% lost) |
+| blocks | 1871 |
+| source → extracted chars | 293,557 → 293,558 (0.0% lost) |
 | print page markers | 332 |
-| footnote refs / bodies | 513 / 512 |
+| footnote refs / bodies | 511 / 511 |
 
 ## Blocking (0)
 
 - none
 
-## Warnings (7)
+## Warnings (6)
 
 - duplicate chapter title x2: زیارة علي بن الحسین علیهما السلام
 - duplicate chapter title x3: زیارة الشهداء
 - duplicate chapter title x2: زیارة العبّاس علیه السلام
-- 146 paragraph(s) shorter than 12 chars — check for fragments
+- 72 paragraph(s) shorter than 12 chars — check for fragments
 - 3 chapter(s) with <=2 blocks
 - back-matter chapter(s), decide keep/mark: تعريف مرکز
-- 1 footnote reference(s) with no body (first: ch-013: ['2'])
 
 ---
 Publish only when **Blocking = 0** (`tools/pipeline.py publish`).

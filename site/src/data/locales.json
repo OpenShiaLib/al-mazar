@@ -4,51 +4,85 @@
     "ar": {
       "label": "العربية",
       "dir": "rtl",
+      "source": true,
+      "available": true,
       "translated": false
     },
     "fa": {
       "label": "فارسی",
       "dir": "rtl",
+      "source": false,
+      "available": false,
       "translated": false
     },
     "ur": {
       "label": "اردو",
       "dir": "rtl",
+      "source": false,
+      "available": false,
       "translated": false
     },
     "en": {
       "label": "English",
       "dir": "ltr",
+      "source": false,
+      "available": false,
       "translated": false
     },
     "fr": {
       "label": "Français",
       "dir": "ltr",
+      "source": false,
+      "available": false,
       "translated": false
     },
     "es": {
       "label": "Español",
       "dir": "ltr",
+      "source": false,
+      "available": false,
       "translated": false
     },
     "pt": {
       "label": "Português",
       "dir": "ltr",
+      "source": false,
+      "available": false,
       "translated": false
     },
     "ru": {
       "label": "Русский",
       "dir": "ltr",
+      "source": false,
+      "available": false,
       "translated": false
     },
     "zh": {
       "label": "中文",
       "dir": "ltr",
+      "source": false,
+      "available": false,
       "translated": false
     },
     "hi": {
       "label": "हिन्दी",
       "dir": "ltr",
+      "source": false,
+      "available": false,
+      "translated": false
+    },
+    "ja": {
+      "label": "日本語",
+      "dir": "ltr",
+      "source": false,
+      "available": false,
+      "translated": false
+    },
+    "id": {
+      "label": "Bahasa Indonesia",
+      "dir": "ltr",
+      "source": false,
+      "available": false,
       "translated": false
     }
   }
